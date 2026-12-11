@@ -1,1 +1,0 @@
-# hsk5-write
